@@ -1,0 +1,8 @@
+## .NET build artifacts
+bin/
+obj/
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.user
